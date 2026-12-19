@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.5.1 (Python 3.15.2 on win32)" generated="2026-12-19T20:18:19.113892" rpa="false" schemaversion="5">
+<suite id="s1" name="Teste4" source="C:\Users\carla\Documents\Projetos\robot-oficial\teste4.robot">
+<test id="s1-t1" name="Cenário 1: Efetuar Login Válido" line="48">
+<kw name="Acessar Site da Qazando">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-12-19T20:18:19.405683" level="INFO">Opening browser 'chrome' to base url 'https://automationpratice.com.br/'.</msg>
+<arg>${SITE_URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-12-19T20:18:19.405420" elapsed="2.679803"/>
+</kw>
+<kw name="Esperar Elemento">
+<kw name="Set Selenium Implicit Wait" owner="SeleniumLibrary">
+<arg>${tempo}s</arg>
+<doc>Sets the implicit wait value used by Selenium.</doc>
+<status status="PASS" start="2026-12-19T20:18:22.086616" elapsed="0.002007"/>
+</kw>
+<arg>5</arg>
+<status status="PASS" start="2026-12-19T20:18:22.085887" elapsed="0.002981"/>
+</kw>
+<status status="PASS" start="2026-12-19T20:18:19.404601" elapsed="2.684426"/>
+</kw>
+<kw name="Clicar no link do Login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-19T20:18:22.091287" level="INFO">Clicking element 'xpath://a[@href='/login']'.</msg>
+<arg>xpath://a[@href='/login']</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-19T20:18:22.090369" elapsed="0.474697"/>
+</kw>
+<status status="PASS" start="2026-12-19T20:18:22.089636" elapsed="0.475580"/>
+</kw>
+<kw name="Preencher Campo de Email">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-19T20:18:22.566692" level="INFO">Typing text 'qazando@teste.com' into text field 'id:user'.</msg>
+<arg>id:user</arg>
+<arg>${USUARIO_EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-19T20:18:22.566398" elapsed="0.455240"/>
+</kw>
+<status status="PASS" start="2026-12-19T20:18:22.565841" elapsed="0.455945"/>
+</kw>
+<kw name="Preencher Campo de Senha">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-12-19T20:18:23.022744" level="INFO">Typing text '123456' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${USUARIO_SENHA}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-19T20:18:23.022470" elapsed="0.087804"/>
+</kw>
+<status status="PASS" start="2026-12-19T20:18:23.022139" elapsed="0.088280"/>
+</kw>
+<kw name="Clicar no botão de Login">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-12-19T20:18:23.112042" level="INFO">Clicking element 'id:btnLogin'.</msg>
+<arg>id:btnLogin</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-19T20:18:23.111646" elapsed="0.102728"/>
+</kw>
+<status status="PASS" start="2026-12-19T20:18:23.111002" elapsed="0.103514"/>
+</kw>
+<kw name="Verificar texto login realizado">
+<kw name="Get Text" owner="SeleniumLibrary">
+<msg time="2026-12-19T20:18:23.252260" level="INFO">${texto_atual} = Login realizado</msg>
+<var>${texto_atual}</var>
+<arg>id:swal2-title</arg>
+<doc>Returns the text value of the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-12-19T20:18:23.215524" elapsed="0.036817"/>
+</kw>
+<kw name="Should Be Equal As Strings" owner="BuiltIn">
+<arg>${texto_atual}</arg>
+<arg>${LOGIN_REALIZADO}</arg>
+<doc>Fails if objects are unequal after converting them to strings.</doc>
+<status status="PASS" start="2026-12-19T20:18:23.252565" elapsed="0.000468"/>
+</kw>
+<status status="PASS" start="2026-12-19T20:18:23.215052" elapsed="0.038068"/>
+</kw>
+<tag>Teste4</tag>
+<status status="PASS" start="2026-12-19T20:18:19.403589" elapsed="3.849938"/>
+</test>
+<status status="PASS" start="2026-12-19T20:18:19.115775" elapsed="4.138541"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Teste4</stat>
+</tag>
+<suite>
+<stat name="Teste4" id="s1" pass="1" fail="0" skip="0">Teste4</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
